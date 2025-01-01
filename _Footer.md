@@ -1,0 +1,1 @@
+If you still have questions, please submit an [issue](https://github.com/iSapozhnik/Launchy-App-Switcher-Launcher/issues)
