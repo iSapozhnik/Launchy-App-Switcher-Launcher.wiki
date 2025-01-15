@@ -8,6 +8,6 @@ A: I agree. But Apple does not allow that:
 
 > Sandboxed applications can’t use this method to terminate other applications. This method returns [false](https://developer.apple.com/documentation/swift/false) when called from a sandboxed application.
 
-(Source)[https://developer.apple.com/documentation/appkit/nsrunningapplication/terminate()]
+[Source](https://developer.apple.com/documentation/appkit/nsrunningapplication/terminate())
 
 ***
