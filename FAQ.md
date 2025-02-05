@@ -11,3 +11,8 @@ A: I agree. But Apple does not allow that:
 [Source](https://developer.apple.com/documentation/appkit/nsrunningapplication/terminate())
 
 ***
+
+### Q: Some keys (B, N, M, [, ]) are not working when the trigger shortcut is set to Left CMD + Right CMD.
+A: Unfortunately, this is a hardware limitation. Check the discussion [here](https://github.com/iSapozhnik/Launchy-App-Switcher-Launcher/issues/8)
+
+***
