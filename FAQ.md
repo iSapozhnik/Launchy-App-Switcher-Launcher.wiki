@@ -21,3 +21,9 @@ A: Unfortunately, this is a hardware limitation. Check the discussion [here](htt
 A: Most probably, you have toggled the "Hide menu bar icon" option, and now it's not in the menu bar. However, you can still open the app preferences. Press the shortcut to bring the Launchy wheel to the screen and then press "comma" (`,`) on the keyboard. This will always open the preferences window regardless of the "Hide menu bar icon" toggle state.
 
 ***
+
+### Q: I toggled "Hide menu bar icon" option off and also forgot the shortcut I've been using to bring Launchy wheel to the screen. How can I reset the app?
+A: To fully reset the app follow these steps:
+- open the Activity Minotor app, find Launchy and kill it
+- open the Terminal app and put the following command `defaults delete com.heavylightapps.Launchy`, press Enter
+- start the Launchy app again. It should be completely reset now
