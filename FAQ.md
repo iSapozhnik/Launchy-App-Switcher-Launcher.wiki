@@ -16,3 +16,8 @@ A: I agree. But Apple does not allow that:
 A: Unfortunately, this is a hardware limitation. Check the discussion [here](https://github.com/iSapozhnik/Launchy-App-Switcher-Launcher/issues/8)
 
 ***
+
+### Q: I did something, and now I don't see the menu bar app icon, and I don't know how to open the preferences window.
+A: Most probably, you have toggled the "Hide menu bar icon" option, and now it's not in the menu bar. However, you can still open the app preferences. Press the shortcut to bring the Launchy wheel to the screen and then press "comma" (`,`) on the keyboard. This will always open the preferences window regardless of the "Hide menu bar icon" toggle state.
+
+***
